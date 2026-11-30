@@ -2,9 +2,10 @@ export default function Home() {
   const members = [
     { title: "代表理事", name: "竹下義晃" },
     { title: "理事", name: "清水俊博" },
-    { title: "理事", name: "丹羽健" },
     { title: "理事", name: "塩原大介" },
     { title: "理事", name: "緑川達也" },
+    // { title: "理事", name: "丹羽健" }, 2026/11/18辞任
+    { title: "理事", name: "池奥裕太" },
   ];
 
   const conferences = [
