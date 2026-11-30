@@ -21,8 +21,18 @@ export default function Home() {
       name: "TSKaigi Hokuriku 2025",
       url: "https://hokuriku.tskaigi.org/",
     },
+    {
+      category: "仙台",
+      name: "TSKaigi Sendai 2026",
+      url: "https://sendai.tskaigi.org/",
+    },
   ];
-  const reports = [
+  const reports: {
+    title: string;
+    financialReportUrl: string;
+    businessReportUrl?: string;
+    minutesUrl?: string;
+  }[] = [
     {
       title: "第一期(2023/12~2024/9)",
       financialReportUrl:
@@ -36,6 +46,13 @@ export default function Home() {
         "./2024/TSKaigiAssociation_financial_report_2nd_period.pdf",
       businessReportUrl:
         "./2024/tskaigiassociation_business_report_2nd_period.pdf",
+    },
+    {
+      title: "第三期(2025/10~2026/9)",
+      financialReportUrl:
+        "./2026/tskaigiassociation_financial_report_3rd_period.pdf",
+      businessReportUrl:
+        "./2026/tskaigiassociation_business_report_3rd_period.pdf",
     },
   ];
 
@@ -123,10 +140,17 @@ export default function Home() {
                 <a href={report.financialReportUrl} className="text-blue-600">
                   決算報告書
                 </a>
-                &nbsp;
-                <a href={report.businessReportUrl} className="text-blue-600">
-                  事業報告書
-                </a>
+                {report.businessReportUrl && (
+                  <>
+                    &nbsp;
+                    <a
+                      href={report.businessReportUrl}
+                      className="text-blue-600"
+                    >
+                      事業報告書
+                    </a>
+                  </>
+                )}
               </li>
             ))}
           </ul>
