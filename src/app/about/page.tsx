@@ -1,9 +1,11 @@
+import Link from "next/link";
+
 export default function Hansha() {
   return (
     <main>
       <div className="flex flex-col bg-brand p-5 rounded-b-md">
         <h1 className="text-4xl font-bold mb-2 text-white">
-          <a href="/">一般社団法人TSKaigi Association</a>
+          <Link href="/">一般社団法人TSKaigi Association</Link>
         </h1>
       </div>
       <div className="px-3 py-5">

@@ -1,6 +1,8 @@
-"use client";
+// サーバーコンポーネントとして SSG のビルド時に描画し、測定IDを静的HTMLへ埋め込む
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+
 export default function GA4() {
-  const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+  if (!GA_MEASUREMENT_ID) return null;
   return (
     <>
       <script
