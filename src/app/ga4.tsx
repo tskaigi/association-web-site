@@ -10,6 +10,7 @@ export default function GA4() {
         src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
       ></script>
       <script
+        // biome-ignore lint/security/noDangerouslySetInnerHtml: ビルド時の環境変数のみを埋め込む固定のGAスニペット
         dangerouslySetInnerHTML={{
           __html: `
   window.dataLayer = window.dataLayer || [];

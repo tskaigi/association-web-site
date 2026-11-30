@@ -10,7 +10,7 @@ export default function Home() {
   const conferences = [
     { category: "東京", name: "TSKaigi 2024", url: "https://2024.tskaigi.org" },
     { category: "東京", name: "TSKaigi 2025", url: "https://2025.tskaigi.org" },
-    { category: "東京", name: "TSKaigi 2026", url: "https://2026.tskaigi.org"},
+    { category: "東京", name: "TSKaigi 2026", url: "https://2026.tskaigi.org" },
     {
       category: "関西",
       name: "TSKaigi Kansai 2024",
@@ -82,8 +82,8 @@ export default function Home() {
                 <div key={category}>
                   <h2 className="text-xl font-bold">{category}</h2>
                   <ul className="list-none p-1">
-                    {conferences.map((conference, index) => (
-                      <li key={index}>
+                    {conferences.map((conference) => (
+                      <li key={conference.url}>
                         <a
                           href={conference.url}
                           className="text-blue-600 text-xl"
@@ -94,7 +94,7 @@ export default function Home() {
                     ))}
                   </ul>
                 </div>
-              )
+              ),
             )}
           </div>
         </div>
@@ -112,8 +112,8 @@ export default function Home() {
               </tr>
             </thead>
             <tbody>
-              {members.map((member, index) => (
-                <tr key={index}>
+              {members.map((member) => (
+                <tr key={member.name}>
                   <td className="border px-4 py-2 border-black">
                     {member.title}
                   </td>
@@ -134,8 +134,8 @@ export default function Home() {
         <div className="flex flex-col">
           <h1 className="text-2xl font-bold">決算報告</h1>
           <ul className="list-disc list-inside text-xl p-1">
-            {reports.map((report, index) => (
-              <li key={index}>
+            {reports.map((report) => (
+              <li key={report.title}>
                 {report.title}{" "}
                 <a href={report.financialReportUrl} className="text-blue-600">
                   決算報告書
