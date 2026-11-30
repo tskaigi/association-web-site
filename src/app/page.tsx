@@ -32,7 +32,6 @@ export default function Home() {
     title: string;
     financialReportUrl: string;
     businessReportUrl?: string;
-    minutesUrl?: string;
   }[] = [
     {
       title: "第一期(2023/12~2024/9)",
